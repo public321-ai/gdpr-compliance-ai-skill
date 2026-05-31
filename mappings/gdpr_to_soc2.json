@@ -1,0 +1,54 @@
+{
+  "mapping_name": "GDPR to SOC 2 Trust Services Criteria",
+  "version": "1.0.0",
+  "mappings": [
+    {
+      "gdpr_article": "Article 5.1.f / Article 32",
+      "gdpr_requirement": "Security of processing",
+      "soc2_criteria": ["CC6.1", "CC6.2", "CC6.3", "CC6.4", "CC6.5", "CC6.6", "CC6.7", "CC6.8", "CC7.1", "CC7.2", "CC7.3", "CC7.4", "CC7.5"],
+      "notes": "Logical and physical access controls, system operations"
+    },
+    {
+      "gdpr_article": "Article 5.1.b",
+      "gdpr_requirement": "Purpose limitation",
+      "soc2_criteria": ["CC1.1", "CC1.2", "CC1.3", "CC1.4", "CC1.5"],
+      "notes": "Control environment and governance"
+    },
+    {
+      "gdpr_article": "Article 5.1.c",
+      "gdpr_requirement": "Data minimization",
+      "soc2_criteria": ["CC6.1", "CC6.2", "CC6.3"],
+      "notes": "Access to personal information"
+    },
+    {
+      "gdpr_article": "Article 5.1.e",
+      "gdpr_requirement": "Storage limitation",
+      "soc2_criteria": ["CC6.1", "CC6.2", "CC6.3", "CC6.7"],
+      "notes": "Data retention and disposal"
+    },
+    {
+      "gdpr_article": "Article 25",
+      "gdpr_requirement": "Data protection by design and by default",
+      "soc2_criteria": ["CC3.1", "CC3.2", "CC3.3", "CC3.4", "CC4.1", "CC4.2"],
+      "notes": "Risk assessment and monitoring"
+    },
+    {
+      "gdpr_article": "Article 32.1.c",
+      "gdpr_requirement": "Availability and access restoration",
+      "soc2_criteria": ["A1.1", "A1.2", "A1.3"],
+      "notes": "Availability criteria"
+    },
+    {
+      "gdpr_article": "Article 33",
+      "gdpr_requirement": "Breach notification",
+      "soc2_criteria": ["CC7.3", "CC7.4", "CC7.5"],
+      "notes": "System operations and incident response"
+    },
+    {
+      "gdpr_article": "Article 35",
+      "gdpr_requirement": "DPIA",
+      "soc2_criteria": ["CC3.1", "CC3.2", "CC3.3", "CC3.4"],
+      "notes": "Risk assessment"
+    }
+  ]
+}

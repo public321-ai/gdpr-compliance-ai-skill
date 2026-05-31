@@ -1,0 +1,48 @@
+{
+  "mapping_name": "GDPR to ISO/IEC 27001:2022",
+  "version": "1.0.0",
+  "mappings": [
+    {
+      "gdpr_article": "Article 5.1.f / Article 32",
+      "gdpr_requirement": "Security of processing",
+      "iso27001_controls": ["A.5.36", "A.8.1", "A.8.2", "A.8.3", "A.8.4", "A.8.5", "A.8.6", "A.8.7", "A.8.8", "A.8.9", "A.8.10", "A.8.11", "A.8.12", "A.8.15", "A.8.16", "A.8.17", "A.8.18", "A.8.19", "A.8.20", "A.8.21", "A.8.22", "A.8.23", "A.8.24", "A.8.25", "A.8.26", "A.8.27", "A.8.28", "A.8.29", "A.8.30", "A.8.31", "A.8.32", "A.8.33", "A.8.34"],
+      "notes": "ISO 27001 Annex A provides comprehensive security controls supporting Article 32"
+    },
+    {
+      "gdpr_article": "Article 25",
+      "gdpr_requirement": "Data protection by design and by default",
+      "iso27001_controls": ["A.5.8", "A.5.37", "A.8.1"],
+      "notes": "Information security in supplier relationships and information security policies"
+    },
+    {
+      "gdpr_article": "Article 30",
+      "gdpr_requirement": "Records of processing activities",
+      "iso27001_controls": ["A.5.9", "A.5.36", "A.8.1", "A.8.2", "A.8.3", "A.8.4", "A.8.5", "A.8.6", "A.8.7", "A.8.8", "A.8.9", "A.8.10", "A.8.11", "A.8.12", "A.8.15", "A.8.16", "A.8.17", "A.8.18", "A.8.19", "A.8.20", "A.8.21", "A.8.22", "A.8.23", "A.8.24", "A.8.25", "A.8.26", "A.8.27", "A.8.28", "A.8.29", "A.8.30", "A.8.31", "A.8.32", "A.8.33", "A.8.34"],
+      "notes": "Inventory of information and assets supports RoPA"
+    },
+    {
+      "gdpr_article": "Article 32.1.c",
+      "gdpr_requirement": "Ability to restore availability and access",
+      "iso27001_controls": ["A.8.13", "A.8.14"],
+      "notes": "Information backup and redundancy"
+    },
+    {
+      "gdpr_article": "Article 32.1.d",
+      "gdpr_requirement": "Regular testing and evaluation",
+      "iso27001_controls": ["A.5.7", "A.5.35", "A.5.36", "A.8.8", "A.8.15", "A.8.16"],
+      "notes": "Threat intelligence, monitoring, and vulnerability management"
+    },
+    {
+      "gdpr_article": "Article 33",
+      "gdpr_requirement": "Breach notification",
+      "iso27001_controls": ["A.5.24", "A.5.25", "A.5.26", "A.5.27", "A.5.28", "A.5.29", "A.5.30", "A.5.31", "A.5.32", "A.5.33", "A.5.34", "A.5.35", "A.5.36", "A.5.37", "A.8.15", "A.8.16"],
+      "notes": "Information security incident management"
+    },
+    {
+      "gdpr_article": "Article 35",
+      "gdpr_requirement": "DPIA",
+      "iso27001_controls": ["A.5.8", "A.5.36", "A.8.1", "A.8.2", "A.8.3", "A.8.4", "A.8.5", "A.8.6", "A.8.7", "A.8.8", "A.8.9", "A.8.10", "A.8.11", "A.8.12", "A.8.15", "A.8.16", "A.8.17", "A.8.18", "A.8.19", "A.8.20", "A.8.21", "A.8.22", "A.8.23", "A.8.24", "A.8.25", "A.8.26", "A.8.27", "A.8.28", "A.8.29", "A.8.30", "A.8.31", "A.8.32", "A.8.33", "A.8.34"],
+      "notes": "Risk assessment and treatment"
+    }
+  ]
+}

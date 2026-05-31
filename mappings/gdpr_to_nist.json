@@ -1,0 +1,55 @@
+{
+  "mapping_name": "GDPR to NIST Cybersecurity Framework 2.0",
+  "version": "1.0.0",
+  "mappings": [
+    {
+      "gdpr_article": "Article 5.1.f / Article 32",
+      "gdpr_requirement": "Security of processing",
+      "nist_functions": ["PROTECT", "DETECT", "RESPOND", "RECOVER"],
+      "nist_categories": ["PR.AC", "PR.AT", "PR.DS", "PR.IP", "PR.MA", "PR.PT", "DE.AE", "DE.CM", "DE.DP", "RS.AN", "RS.CO", "RS.MI", "RS.PL", "RC.RP", "RC.CO", "RC.IM", "RC.RR"],
+      "notes": "NIST CSF 2.0 provides comprehensive security controls"
+    },
+    {
+      "gdpr_article": "Article 25",
+      "gdpr_requirement": "Data protection by design and by default",
+      "nist_functions": ["GOVERN", "PROTECT"],
+      "nist_categories": ["GV.RR", "GV.PO", "GV.OC", "GV.RM", "PR.DS", "PR.PT"],
+      "notes": "Governance and privacy by design alignment"
+    },
+    {
+      "gdpr_article": "Article 30",
+      "gdpr_requirement": "Records of processing activities",
+      "nist_functions": ["GOVERN", "IDENTIFY"],
+      "nist_categories": ["GV.OC", "ID.AM", "ID.BE", "ID.RA"],
+      "notes": "Asset management and risk assessment"
+    },
+    {
+      "gdpr_article": "Article 32.1.c",
+      "gdpr_requirement": "Availability and access restoration",
+      "nist_functions": ["RECOVER"],
+      "nist_categories": ["RC.RP", "RC.CO", "RC.IM", "RC.RR"],
+      "notes": "Recovery planning and continuity"
+    },
+    {
+      "gdpr_article": "Article 32.1.d",
+      "gdpr_requirement": "Regular testing and evaluation",
+      "nist_functions": ["GOVERN", "DETECT"],
+      "nist_categories": ["GV.RM", "DE.CM", "DE.DP"],
+      "notes": "Continuous monitoring and improvement"
+    },
+    {
+      "gdpr_article": "Article 33",
+      "gdpr_requirement": "Breach notification",
+      "nist_functions": ["RESPOND"],
+      "nist_categories": ["RS.AN", "RS.CO", "RS.MI", "RS.PL"],
+      "notes": "Incident response and communication"
+    },
+    {
+      "gdpr_article": "Article 35",
+      "gdpr_requirement": "DPIA",
+      "nist_functions": ["GOVERN", "IDENTIFY"],
+      "nist_categories": ["GV.RR", "GV.RM", "ID.RA", "ID.SC"],
+      "notes": "Risk assessment and supply chain risk"
+    }
+  ]
+}

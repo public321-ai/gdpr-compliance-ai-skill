@@ -1,0 +1,78 @@
+{
+  "mapping_name": "GDPR to HIPAA Security & Privacy Rules",
+  "version": "1.0.0",
+  "mappings": [
+    {
+      "gdpr_article": "Article 5.1.f / Article 32",
+      "gdpr_requirement": "Security of processing",
+      "hipaa_rules": ["Security Rule §164.312", "Security Rule §164.308(a)(1)", "Security Rule §164.308(a)(4)", "Security Rule §164.308(a)(5)", "Security Rule §164.308(a)(6)", "Security Rule §164.308(a)(7)"],
+      "notes": "Technical safeguards, administrative safeguards"
+    },
+    {
+      "gdpr_article": "Article 5.1.a",
+      "gdpr_requirement": "Lawfulness, fairness, transparency",
+      "hipaa_rules": ["Privacy Rule §164.520", "Privacy Rule §164.530"],
+      "notes": "Notice of privacy practices, administrative requirements"
+    },
+    {
+      "gdpr_article": "Article 5.1.b",
+      "gdpr_requirement": "Purpose limitation",
+      "hipaa_rules": ["Privacy Rule §164.502(b)", "Privacy Rule §164.510", "Privacy Rule §164.512"],
+      "notes": "Minimum necessary standard, permitted disclosures"
+    },
+    {
+      "gdpr_article": "Article 5.1.c",
+      "gdpr_requirement": "Data minimization",
+      "hipaa_rules": ["Privacy Rule §164.502(b)", "Privacy Rule §164.514(d)"],
+      "notes": "Minimum necessary standard, de-identification"
+    },
+    {
+      "gdpr_article": "Article 5.1.d",
+      "gdpr_requirement": "Accuracy",
+      "hipaa_rules": ["Privacy Rule §164.526"],
+      "notes": "Amendment of protected health information"
+    },
+    {
+      "gdpr_article": "Article 5.1.e",
+      "gdpr_requirement": "Storage limitation",
+      "hipaa_rules": ["Privacy Rule §164.530(j)", "Security Rule §164.310(d)(2)"],
+      "notes": "Retention and disposal"
+    },
+    {
+      "gdpr_article": "Article 12-23",
+      "gdpr_requirement": "Data subject rights",
+      "hipaa_rules": ["Privacy Rule §164.524", "Privacy Rule §164.526", "Privacy Rule §164.528"],
+      "notes": "Access, amendment, accounting of disclosures"
+    },
+    {
+      "gdpr_article": "Article 25",
+      "gdpr_requirement": "Data protection by design and by default",
+      "hipaa_rules": ["Security Rule §164.308(a)(1)(ii)(B)", "Security Rule §164.308(a)(1)(ii)(C)"],
+      "notes": "Risk analysis and risk management"
+    },
+    {
+      "gdpr_article": "Article 28",
+      "gdpr_requirement": "Processor obligations",
+      "hipaa_rules": ["Privacy Rule §164.502(e)", "Privacy Rule §164.504(e)"],
+      "notes": "Business associate contracts"
+    },
+    {
+      "gdpr_article": "Article 30",
+      "gdpr_requirement": "Records of processing",
+      "hipaa_rules": ["Security Rule §164.308(a)(1)(ii)(D)", "Security Rule §164.308(a)(6)(ii)"],
+      "notes": "Information access management, security incident procedures"
+    },
+    {
+      "gdpr_article": "Article 33",
+      "gdpr_requirement": "Breach notification",
+      "hipaa_rules": ["Breach Notification Rule §164.400-414"],
+      "notes": "Breach notification requirements"
+    },
+    {
+      "gdpr_article": "Article 35",
+      "gdpr_requirement": "DPIA",
+      "hipaa_rules": ["Security Rule §164.308(a)(1)(ii)(A)", "Security Rule §164.308(a)(1)(ii)(B)"],
+      "notes": "Risk analysis"
+    }
+  ]
+}

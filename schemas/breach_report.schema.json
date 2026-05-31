@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BreachReport",
+  "type": "object",
+  "required": ["breach_id", "discovery_date", "classification", "affected_data"],
+  "properties": {
+    "breach_id": { "type": "string" },
+    "discovery_date": { "type": "string", "format": "date-time" },
+    "notification_deadline": { "type": "string", "format": "date-time" },
+    "classification": {
+      "type": "string",
+      "enum": ["confidentiality", "integrity", "availability", "combination"]
+    },
+    "severity": { "type": "string", "enum": ["low", "medium", "high", "critical"] },
+    "affected_data": {
+      "type": "object",
+      "required": ["categories", "subjects_approximate", "special_categories"],
+      "properties": {
+        "categories": { "type": "array", "items": { "type": "string" } },
+        "subjects_approximate": { "type": "integer", "minimum": 0 },
+        "special_categories": { "type": "boolean" },
+        "children_affected": { "type": "boolean" }
+      }
+    },
+    "root_cause": { "type": "string" },
+    "description": { "type": "string" },
+    "risk_assessment": {
+      "type": "object",
+      "properties": {
+        "to_rights_freedoms": { "type": "string", "enum": ["unlikely", "possible", "likely"] },
+        "to_high_risk": { "type": "string", "enum": ["no", "yes"] },
+        "justification": { "type": "string" }
+      }
+    },
+    "notifications": {
+      "type": "object",
+      "properties": {
+        "dpa_notified": { "type": "boolean" },
+        "dpa_notification_date": { "type": "string", "format": "date-time" },
+        "subjects_notified": { "type": "boolean" },
+        "subjects_notification_date": { "type": "string", "format": "date-time" },
+        "dpa_name": { "type": "string" }
+      }
+    },
+    "remediation": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "action": { "type": "string" },
+          "status": { "type": "string", "enum": ["planned", "in_progress", "completed"] },
+          "owner": { "type": "string" },
+          "due_date": { "type": "string", "format": "date" }
+        }
+      }
+    },
+    "documentation_complete": { "type": "boolean" }
+  }
+}

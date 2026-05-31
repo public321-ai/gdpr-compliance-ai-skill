@@ -1,0 +1,53 @@
+{
+  "ropa_id": "ropa-001",
+  "organization": {
+    "name": "Example Corp",
+    "contact": "privacy@example.com",
+    "dpo_contact": "dpo@example.com"
+  },
+  "entries": [
+    {
+      "entry_id": "E-001",
+      "role": "controller",
+      "controller_name": "Example Corp",
+      "purposes": ["Customer order fulfillment", "Customer support"],
+      "data_subjects": ["customers"],
+      "personal_data": ["name", "email", "address", "phone", "order_history"],
+      "special_categories": false,
+      "recipients": [
+        {
+          "name": "Logistics Partner",
+          "category": "processor",
+          "country": "Germany"
+        },
+        {
+          "name": "Payment Gateway",
+          "category": "processor",
+          "country": "Ireland"
+        }
+      ],
+      "transfers_outside_eea": false,
+      "retention": "7 years after last order",
+      "retention_criteria": "Tax record requirements",
+      "security": "AES-256 encryption, RBAC, MFA, quarterly access reviews",
+      "last_reviewed": "2026-05-01"
+    },
+    {
+      "entry_id": "E-002",
+      "role": "processor",
+      "controller_name": "Example Corp",
+      "processor_name": "CloudHost Pro",
+      "purposes": ["Cloud infrastructure hosting"],
+      "data_subjects": ["customers", "employees"],
+      "personal_data": ["all data stored in hosted applications"],
+      "special_categories": true,
+      "recipients": [],
+      "transfers_outside_eea": true,
+      "transfer_safeguards": "EU Standard Contractual Clauses (2021) with additional technical safeguards",
+      "retention": "As per controller instructions",
+      "retention_criteria": "Contractual obligation",
+      "security": "ISO 27001 certified, SOC 2 Type II, encryption at rest and in transit",
+      "last_reviewed": "2026-04-15"
+    }
+  ]
+}

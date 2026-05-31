@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LawfulBasis",
+  "type": "object",
+  "required": ["assessment_id", "processing_activity", "basis_selected"],
+  "properties": {
+    "assessment_id": { "type": "string" },
+    "processing_activity": { "type": "string" },
+    "basis_selected": {
+      "type": "string",
+      "enum": ["consent", "contract", "legal_obligation", "vital_interests", "public_task", "legitimate_interests"]
+    },
+    "justification": { "type": "string" },
+    "necessity_assessment": { "type": "string" },
+    "special_category_condition": {
+      "type": "string",
+      "enum": ["explicit_consent", "employment_law", "vital_interests", "public_interest", "legal_claims", "substantial_public_interest", "healthcare", "public_health", "archiving_research", "none"]
+    },
+    "legitimate_interest_assessment": {
+      "type": "object",
+      "properties": {
+        "purpose": { "type": "string" },
+        "necessity": { "type": "string" },
+        "balancing_test": { "type": "string" },
+        "data_subject_impact": { "type": "string" },
+        "mitigation": { "type": "string" },
+        "conclusion": { "type": "string", "enum": ["li_applies", "li_overridden"] }
+      }
+    },
+    "consent_details": {
+      "type": "object",
+      "properties": {
+        "mechanism": { "type": "string" },
+        "withdrawal_method": { "type": "string" },
+        "granularity": { "type": "string" },
+        "record_id": { "type": "string" }
+      }
+    },
+    "review_date": { "type": "string", "format": "date" },
+    "approved_by": { "type": "string" }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DSAR",
+  "type": "object",
+  "required": ["request_id", "request_type", "received_date", "data_subject"],
+  "properties": {
+    "request_id": { "type": "string" },
+    "request_type": {
+      "type": "string",
+      "enum": ["access", "rectification", "erasure", "restriction", "portability", "objection", "automated_decision_making"]
+    },
+    "received_date": { "type": "string", "format": "date-time" },
+    "deadline_date": { "type": "string", "format": "date-time" },
+    "channel": { "type": "string", "enum": ["email", "web_form", "letter", "phone", "in_person"] },
+    "data_subject": {
+      "type": "object",
+      "required": ["identifier"],
+      "properties": {
+        "identifier": { "type": "string" },
+        "verified": { "type": "boolean", "default": false },
+        "verification_method": { "type": "string" },
+        "is_child": { "type": "boolean", "default": false },
+        "parent_guardian_verified": { "type": "boolean" }
+      }
+    },
+    "scope": { "type": "string" },
+    "systems_queried": { "type": "array", "items": { "type": "string" } },
+    "data_found": { "type": "boolean" },
+    "exceptions_applied": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "article": { "type": "string" },
+          "justification": { "type": "string" }
+        }
+      }
+    },
+    "response_draft": { "type": "string" },
+    "response_sent": { "type": "boolean", "default": false },
+    "response_date": { "type": "string", "format": "date-time" },
+    "extension_applied": { "type": "boolean", "default": false },
+    "extension_reason": { "type": "string" },
+    "status": { "type": "string", "enum": ["received", "identity_verification", "processing", "review", "response_draft", "completed", "refused"] }
+  }
+}

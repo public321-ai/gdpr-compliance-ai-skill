@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RoPA",
+  "type": "object",
+  "required": ["ropa_id", "organization", "entries"],
+  "properties": {
+    "ropa_id": { "type": "string" },
+    "organization": {
+      "type": "object",
+      "required": ["name", "contact"],
+      "properties": {
+        "name": { "type": "string" },
+        "contact": { "type": "string" },
+        "dpo_contact": { "type": "string" }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["entry_id", "role", "purposes", "data_subjects", "personal_data", "recipients", "retention", "security"],
+        "properties": {
+          "entry_id": { "type": "string" },
+          "role": { "type": "string", "enum": ["controller", "processor", "joint_controller"] },
+          "controller_name": { "type": "string" },
+          "processor_name": { "type": "string" },
+          "purposes": { "type": "array", "items": { "type": "string" } },
+          "data_subjects": { "type": "array", "items": { "type": "string" } },
+          "personal_data": { "type": "array", "items": { "type": "string" } },
+          "special_categories": { "type": "boolean" },
+          "recipients": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "category": { "type": "string", "enum": ["internal", "processor", "third_party", "international_org"] },
+                "country": { "type": "string" }
+              }
+            }
+          },
+          "transfers_outside_eea": { "type": "boolean" },
+          "transfer_safeguards": { "type": "string" },
+          "retention": { "type": "string" },
+          "retention_criteria": { "type": "string" },
+          "security": { "type": "string" },
+          "last_reviewed": { "type": "string", "format": "date" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DataInventory",
+  "type": "object",
+  "required": ["inventory_id", "version", "last_updated", "datasets"],
+  "properties": {
+    "inventory_id": { "type": "string", "format": "uuid" },
+    "version": { "type": "string", "pattern": "^\d+\.\d+\.\d+$" },
+    "last_updated": { "type": "string", "format": "date-time" },
+    "owner": { "type": "string" },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["dataset_id", "name", "data_subjects", "personal_data_categories", "lawful_basis", "retention_period", "security_measures"],
+        "properties": {
+          "dataset_id": { "type": "string" },
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "data_subjects": {
+            "type": "array",
+            "items": { "type": "string", "enum": ["employees", "customers", "prospects", "suppliers", "children", "vulnerable", "public"] }
+          },
+          "personal_data_categories": {
+            "type": "array",
+            "items": { "type": "string", "enum": ["basic", "contact", "financial", "location", "online_identifier", "sensitive", "criminal", "biometric", "genetic"] }
+          },
+          "special_category": { "type": "boolean", "default": false },
+          "lawful_basis": { "type": "string", "enum": ["consent", "contract", "legal_obligation", "vital_interests", "public_task", "legitimate_interests"] },
+          "purpose": { "type": "string" },
+          "retention_period": { "type": "string" },
+          "retention_criteria": { "type": "string" },
+          "data_sources": { "type": "array", "items": { "type": "string" } },
+          "recipients": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "type": { "type": "string", "enum": ["internal", "processor", "third_party", "international"] },
+                "safeguards": { "type": "string" }
+              }
+            }
+          },
+          "security_measures": {
+            "type": "array",
+            "items": { "type": "string", "enum": ["encryption", "pseudonymization", "access_control", "audit_log", "backup", "physical_security"] }
+          },
+          "cross_border_transfer": { "type": "boolean", "default": false },
+          "transfer_mechanism": { "type": "string", "enum": ["adequacy_decision", "sccs", "bcrs", "certification", "derogation"] }
+        }
+      }
+    }
+  }
+}

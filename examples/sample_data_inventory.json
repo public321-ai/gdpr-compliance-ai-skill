@@ -1,0 +1,58 @@
+{
+  "inventory_id": "inv-001",
+  "version": "1.0.0",
+  "last_updated": "2026-05-31T12:00:00Z",
+  "owner": "DPO Office",
+  "datasets": [
+    {
+      "dataset_id": "DS-001",
+      "name": "Customer CRM",
+      "description": "Primary customer relationship management database",
+      "data_subjects": ["customers", "prospects"],
+      "personal_data_categories": ["basic", "contact", "financial"],
+      "special_category": false,
+      "lawful_basis": "contract",
+      "purpose": "Customer account management and billing",
+      "retention_period": "7 years after account closure",
+      "retention_criteria": "Tax and legal obligations",
+      "data_sources": ["Website registration", "Sales team", "Payment processor"],
+      "recipients": [
+        {
+          "name": "Payment Processor Ltd",
+          "type": "processor",
+          "safeguards": "DPA with SCCs"
+        },
+        {
+          "name": "Analytics Provider",
+          "type": "processor",
+          "safeguards": "DPA, anonymized data only"
+        }
+      ],
+      "security_measures": ["encryption", "access_control", "audit_log", "backup"],
+      "cross_border_transfer": true,
+      "transfer_mechanism": "sccs"
+    },
+    {
+      "dataset_id": "DS-002",
+      "name": "HR Employee Records",
+      "description": "Human resources and payroll data",
+      "data_subjects": ["employees"],
+      "personal_data_categories": ["basic", "contact", "financial", "health"],
+      "special_category": true,
+      "lawful_basis": "legal_obligation",
+      "purpose": "Payroll processing, benefits administration, occupational health",
+      "retention_period": "Duration of employment + 7 years",
+      "retention_criteria": "Employment law and tax requirements",
+      "data_sources": ["HR onboarding", "Payroll system", "Occupational health provider"],
+      "recipients": [
+        {
+          "name": "Payroll Bureau",
+          "type": "processor",
+          "safeguards": "DPA with enhanced clauses"
+        }
+      ],
+      "security_measures": ["encryption", "access_control", "audit_log", "physical_security"],
+      "cross_border_transfer": false
+    }
+  ]
+}
